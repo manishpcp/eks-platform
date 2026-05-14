@@ -1,0 +1,26 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+- ../../base
+
+namespace: app
+
+commonLabels:
+  environment: stage
+
+patches:
+- patch: |-
+    - op: replace
+      path: /spec/replicas
+      value: 2
+  target:
+    kind: Deployment
+    name: app
+- patch: |-
+    - op: replace
+      path: /spec/minReplicas
+      value: 2
+  target:
+    kind: HorizontalPodAutoscaler
+    name: app-hpa

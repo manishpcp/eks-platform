@@ -1,0 +1,32 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: app-networkpolicy
+  namespace: app
+spec:
+  podSelector:
+    matchLabels:
+      app: scalable-app
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+  # ALB uses ip target-type — traffic arrives from ALB node IPs, not kube-system pods
+  - ports:
+    - protocol: TCP
+      port: 8000
+  egress:
+  # PostgreSQL (RDS)
+  - ports:
+    - protocol: TCP
+      port: 5432
+  # AWS APIs and ECR (HTTPS)
+  - ports:
+    - protocol: TCP
+      port: 443
+  # DNS resolution
+  - ports:
+    - protocol: UDP
+      port: 53
+    - protocol: TCP
+      port: 53
