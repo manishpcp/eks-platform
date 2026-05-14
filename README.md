@@ -4,35 +4,6 @@
 
 ---
 
-## GitHub Repository Suggestions
-
-**Recommended repository name (slug):**
-```
-eks-platform
-```
-
-**Alternative slugs** (pick based on your focus):
-```
-aws-eks-platform          # broad, searchable
-eks-one-command-deploy    # highlights the key feature
-terraform-eks-starter     # positions it as a starter/template
-production-eks-blueprint  # positions it as a reference architecture
-eks-aurora-fastapi        # specific stack
-```
-
-**Recommended GitHub description** (≤ 350 chars, shown under repo name):
-```
-Production-grade AWS EKS platform — VPC, ALB, Aurora Serverless v2, ECR, IRSA, HPA, and CloudWatch. Single command to deploy, single command to destroy cleanly. Reusable for any containerised application.
-```
-
-**Recommended topics/tags** (add in GitHub → Settings → Topics):
-```
-aws  eks  kubernetes  terraform  helm  aurora  fastapi  python
-infrastructure-as-code  devops  platform-engineering  iac
-eks-cluster  aws-eks  aurora-serverless  alb  irsa  hpa  kustomize
-```
-
----
 
 ## What This Is
 
