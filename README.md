@@ -1,4 +1,4 @@
-# eks-platform — Production EKS on AWS, One Command to Deploy
+# EKS-Platform — Production EKS on AWS, One Command to Deploy
 
 > A battle-tested, fully automated AWS EKS platform with VPC, ALB, Aurora Serverless v2, ECR, IRSA, HPA, and clean teardown — deployed with a single `make deploy` and destroyed cleanly with `make clean`.
 
